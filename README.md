@@ -55,7 +55,7 @@ El cliente queda en `http://localhost:5173/`.
 | `VITE_API_URL` | URL base de la API | `http://127.0.0.1:8000/api` |
 
 ## Qué origen espera cada uno
-- El **servidor** espera peticiones desde `http://localhost:5173` (el origen del cliente React). Nunca se usa el comodín `*`.
+- El **servidor** espera peticiones desde `http://localhost:5173` (el origen del cliente React). Nunca se usa el comodin de origen.
 - El **cliente** espera la API en `http://127.0.0.1:8000/api/`.
 
 ## Endpoints
