@@ -21,7 +21,12 @@ class ProductSerializer(serializers.ModelSerializer):
         queryset=Category.objects.all(),
         source="category",
         write_only=True,
-        error_messages={"required": "Elige una categoría.", "does_not_exist": "La categoría no existe."},
+        error_messages={
+            "required": "Elige una categoría.",
+            "null": "Elige una categoría.",
+            "does_not_exist": "La categoría no existe.",
+            "incorrect_type": "Elige una categoría.",
+        },
     )
     image = serializers.ImageField(required=False, allow_null=True)
 

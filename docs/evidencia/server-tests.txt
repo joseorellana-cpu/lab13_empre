@@ -1,0 +1,47 @@
+Creating test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+Found 8 test(s).
+Operations to perform:
+  Synchronize unmigrated apps: corsheaders, messages, rest_framework, staticfiles
+  Apply all migrations: admin, auth, catalog, contenttypes, productos, sessions
+Synchronizing apps without migrations:
+  Creating tables...
+    Running deferred SQL...
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying auth.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying catalog.0001_initial... OK
+  Applying catalog.0002_alter_category_description_alter_category_name_and_more... OK
+  Applying productos.0001_initial... OK
+  Applying sessions.0001_initial... OK
+System check identified no issues (0 silenced).
+test_a_category_with_products_cannot_be_deleted (catalog.tests.CatalogApiTests.test_a_category_with_products_cannot_be_deleted) ... Conflict: /api/categories/2/
+ok
+test_categories_are_listed_from_the_api (catalog.tests.CatalogApiTests.test_categories_are_listed_from_the_api) ... ok
+test_create_validates_name_price_and_category (catalog.tests.CatalogApiTests.test_create_validates_name_price_and_category) ... Bad Request: /api/products/
+ok
+test_create_with_category_id_and_answer_with_nested_category (catalog.tests.CatalogApiTests.test_create_with_category_id_and_answer_with_nested_category) ... ok
+test_filter_by_category (catalog.tests.CatalogApiTests.test_filter_by_category) ... ok
+test_list_nests_the_category_with_its_description (catalog.tests.CatalogApiTests.test_list_nests_the_category_with_its_description) ... ok
+test_one_request_one_query_however_many_products (catalog.tests.CatalogApiTests.test_one_request_one_query_however_many_products) ... ok
+test_update_and_delete (catalog.tests.CatalogApiTests.test_update_and_delete) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.043s
+
+OK
+Destroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
